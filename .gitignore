@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# LaTeX build artefacts (paper/main.pdf is a build output; the canonical
+# compiled report committed to this repo lives at docs/report.pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+paper/main.pdf
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
